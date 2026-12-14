@@ -91,7 +91,7 @@ while True:
     elif choice == "6":
         count_books()
     elif choice == "7":
-        print("Goodbye! Have A Nice Day!")
+        print("Goodbye! Have A good Day!")
         break
     else:
         print("Invalid choice")
